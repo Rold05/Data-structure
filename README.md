@@ -22,7 +22,7 @@ python tests/run_tests.py                                   # all automated test
 python tests/mutation_check.py                              # shows the suite detects floor division (//) instead of truncation
 ```
 
-The generated file is self-contained (the `idiv` helper is embedded), so no extra module is needed.
+The leaked file is self-contained (the `idiv` helper is embedded), so no extra module is needed.
 On a compilation error the compiler prints stage, line, column and reason, exits with code 1 and
 writes **no** output file. Windows: use `python` or `py`; macOS/Linux: `python3` if `python` is missing.
 
