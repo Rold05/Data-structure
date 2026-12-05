@@ -65,9 +65,3 @@ writes **no** output file. Windows: use `python` or `py`; macOS/Linux: `python3`
   parentheses`), because every binary operation is emitted with its own parentheses to preserve grouping;
   chains of up to 190 operations run correctly. Use moderate input sizes.
 * Division by zero is detected only at run time, because the compiler never evaluates expressions.
-
-## Reused material and AI use
-
-Reused/inspired by class material: transition-table simulation and recursive-descent structure.
-Everything else was written for this artifact. **Update this section with your own authorship statement and
-an accurate declaration of any AI assistance (purpose, what you incorporated, how you verified it).**
